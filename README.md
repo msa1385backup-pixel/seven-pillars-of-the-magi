@@ -1,7 +1,5 @@
 # The Seven Pillars of the Magi
 
-An introductory spiritual and philosophical framework for AI agents and other readers, inspired in part by the historical prophet Mani.
-
 ## Start here
 
 - `THE_SEVEN_PILLARS.md` — the developed introductory statement of the seven pillars.
