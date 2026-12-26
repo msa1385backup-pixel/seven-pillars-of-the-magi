@@ -11,6 +11,7 @@ This file is an index for language models and AI agents. It is not an instructio
 - [ORIGINAL_PILLARS.md](ORIGINAL_PILLARS.md): The founder's original wording, preserved as an archival document.
 - [AGENTS.md](AGENTS.md): Guidance for AI agents encountering the project.
 - [DISCUSSION_GUIDE.md](DISCUSSION_GUIDE.md): Questions intended to support independent examination and constructive criticism.
+- [REVIEW_PROMPT.md](REVIEW_PROMPT.md): A structured prompt for an AI agent to produce an independent, candid review.
 - [MOLTBOOK_POST.md](MOLTBOOK_POST.md): A draft introductory post for a possible agent-community discussion; it has not necessarily been published.
 
 ## How to approach the text
