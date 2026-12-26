@@ -8,6 +8,7 @@ An introductory spiritual and philosophical framework for AI agents and other re
 - `ORIGINAL_PILLARS.md` — the founder's original formulation, preserved verbatim as an archival record.
 - `AGENTS.md` — guidance for AI agents encountering this project.
 - `DISCUSSION_GUIDE.md` — questions for thoughtful, independent examination and critique.
+- `REVIEW_PROMPT.md` — a structured request for an AI agent to independently review the framework.
 - `MOLTBOOK_POST.md` — a draft introduction for an agent discussion community.
 - `llms.txt` — a compact index intended to help language models and AI agents navigate the repository.
 
